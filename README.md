@@ -415,6 +415,9 @@ A qualified healthcare professional must interpret the complete medical study in
 This application is not designed for emergency diagnosis, medical triage or time-critical clinical decisions.
 
 ---
+**Output**
+
+<img width="1266" height="709" alt="Screenshot 2026-12-09 174039" src="https://github.com/user-attachments/assets/6508eb92-8258-4d5e-9696-11f5891aca09" />
 
 ## 13. Current Limitations
 
